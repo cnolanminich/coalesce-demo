@@ -1,0 +1,14 @@
+type: coalesce_demo.components.coalesce_job.CoalesceJob
+
+attributes:
+  job_id: customer_metrics_calculation
+  environment_id: prod-env-001
+  asset_key: customer_metrics
+  owner: analytics-team@company.com
+  kinds:
+    - coalesce
+    - transformation
+  deps:
+    - cleaned_customer_data
+  poll_interval: 30
+  timeout: 3600

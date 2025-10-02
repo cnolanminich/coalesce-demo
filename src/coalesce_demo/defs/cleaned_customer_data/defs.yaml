@@ -1,0 +1,14 @@
+type: coalesce_demo.components.coalesce_job.CoalesceJob
+
+attributes:
+  job_id: customer_data_cleaning
+  environment_id: prod-env-001
+  asset_key: cleaned_customer_data
+  owner: data-engineering@company.com
+  kinds:
+    - coalesce
+    - transformation
+  deps:
+    - raw_customer_data
+  poll_interval: 30
+  timeout: 3600
